@@ -1,0 +1,19 @@
+* XTherion
+  * Keyboard shortcut to delete the selected line point - Ctrl+Shift+D
+  * Keyboard shortcuts to zoom in and out - Ctrl+Up/Down
+  * Colouring of several lines based on type: walls, pit, slope, border, etc
+  * Colouring and triangular shape of station points
+  * Line simplification command to reduce number of points in a line. Setting for smoothness in xtherion.ini
+
+* Therion
+  * Updated .3d export to include coordinate system and and date-surveyed
+  * Added basic CSV database export with survey legs, names and equate commands
+  * Fix warning "Can't Open Cavern Log File For Input" with newer versions of Survex installed. Suggested by Olly Betts http://mailman.speleo.sk/pipermail/therion/2015-September/006072.html
+  * Updated line rope, which was hidden by default; added option to show/hide anchors and rebelay loops with the "-anchors on/off" and "-rebelays on/off" options. Based on the already existing metapost code
+  * Updated line handrail to use small squares instead of points to look a bit different from line rope
+  * KML map/model exports with name (survey title) and description (length/depth) in the specified language
+  * KML map/model include entrances with custom icons
+  * KML model shows surveys and subsurveys with their names in a tree-like structure
+  * KML model contains surface legs in a different subfolder and colour
+  * KML map shows list if maps with their defined colours (if -layout option is used)
+  * KML map contains the map-comment text (if -layout option is used)
