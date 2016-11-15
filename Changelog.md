@@ -1,11 +1,15 @@
-* XTherion
+### XTherion
   * Keyboard shortcut to delete the selected line point - Ctrl+Shift+D
   * Keyboard shortcuts to zoom in and out - Ctrl+Up/Down
   * Colouring of several lines based on type: walls, pit, slope, border, etc
   * Colouring and triangular shape of station points
   * Line simplification command to reduce number of points in a line. Setting for smoothness in xtherion.ini
 
-* Therion
+### Therion
+* November 2016
+  * Added 4 more symbol scales to the existing 5 ones: 2XS < XS < S < M < L < XL < 2XL < 3XL < 4XL. Each is approximately 50% larger than the previous.
+
+* Older
   * Updated .3d export to include coordinate system and and date-surveyed
   * Added basic CSV database export with survey legs, names and equate commands
   * Fix warning "Can't Open Cavern Log File For Input" with newer versions of Survex installed. Suggested by Olly Betts http://mailman.speleo.sk/pipermail/therion/2015-September/006072.html
