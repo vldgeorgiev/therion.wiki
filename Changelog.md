@@ -12,7 +12,7 @@
 * Older
   * Updated .3d export to include coordinate system and and date-surveyed
   * Added basic CSV database export with survey legs, names and equate commands
-  * Fix warning "Can't Open Cavern Log File For Input" with newer versions of Survex installed. Suggested by Olly Betts http://mailman.speleo.sk/pipermail/therion/2015-September/006072.html
+  * Fix warning "Can't Open Cavern Log File For Input" with newer versions of Survex installed. Suggested by Olly Betts https://mailman.speleo.sk/pipermail/therion/2015-September/005604.html
   * Updated line rope, which was hidden by default; added option to show/hide anchors and rebelay loops with the "-anchors on/off" and "-rebelays on/off" options. Based on the already existing metapost code
   * Updated line handrail to use small squares instead of points to look a bit different from line rope
   * KML map/model exports with name (survey title) and description (length/depth) in the specified language
