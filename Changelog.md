@@ -1,4 +1,8 @@
 ### XTherion
+* November 2016
+  * Added 4 more symbol scales to the existing 5 ones: 2XS < XS < S < M < L < XL < 2XL < 3XL < 4XL. Each is approximately 50% larger than the previous.
+
+* Older
   * Keyboard shortcut to delete the selected line point - Ctrl+Shift+D
   * Keyboard shortcuts to zoom in and out - Ctrl+Up/Down
   * Colouring of several lines based on type: walls, pit, slope, border, etc
@@ -7,6 +11,7 @@
 
 ### Therion
 * November 2016
+  * Updated elevation grid to show both depth and altitude of cave, instead of altitude only. Depth is in the left column, altitude in the right.
   * Added 4 more symbol scales to the existing 5 ones: 2XS < XS < S < M < L < XL < 2XL < 3XL < 4XL. Each is approximately 50% larger than the previous.
 
 * Older
