@@ -1,4 +1,6 @@
 ### XTherion
+* December 2016
+  * Russian translation updates by V. Suhachev
 * November 2016
   * Added 4 more symbol scales to the existing 5 ones: 2XS < XS < S < M < L < XL < 2XL < 3XL < 4XL. Each is approximately 50% larger than the previous.
 
@@ -10,6 +12,8 @@
   * Line simplification command to reduce number of points in a line. Setting for smoothness in xtherion.ini
 
 ### Therion
+* December 2016
+  * Russian translation updates by V. Suhachev
 * November 2016
   * Option to disable surface or splay shots in kml models.
   * Option "-enable/-disable entrances" in kml model and map exports. It is based on the existing option for model exports. The parameter for "map" is new and only supports KML entrances so far.
