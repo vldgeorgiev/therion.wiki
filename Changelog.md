@@ -13,6 +13,9 @@
 
 ### Therion
 * December 2016
+  * The list KML and HTML exports use the filename as a title. A bit better language export in them too
+  * Option to disable surface or splay shots in kml model "-disable surface-centerline"
+  * Option "-enable/-disable entrances" in kml model and map exports. The parameter for "map" is new and only supports KML entrances so far.
   * Russian translation updates by V. Suhachev
 * November 2016
   * Option to disable surface or splay shots in kml models.
