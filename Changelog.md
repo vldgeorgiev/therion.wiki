@@ -14,11 +14,9 @@
 ### Therion
 * December 2016
   * The list KML and HTML exports use the filename as a title. A bit better language export in them too
-  * Option to disable surface or splay shots in kml model "-disable surface-centerline"
-  * Option "-enable/-disable entrances" in kml model and map exports. The parameter for "map" is new and only supports KML entrances so far.
   * Russian translation updates by V. Suhachev
 * November 2016
-  * Option to disable surface or splay shots in kml models.
+  * Option to disable surface or splay shots in kml model "-disable surface-centerline"
   * Option "-enable/-disable entrances" in kml model and map exports. It is based on the existing option for model exports. The parameter for "map" is new and only supports KML entrances so far.
   * Updated elevation grid to show both depth and altitude of cave, instead of altitude only. Depth is in the left column, altitude in the right.
   * Added 4 more symbol scales to the existing 5 ones: 2XS < XS < S < M < L < XL < 2XL < 3XL < 4XL. Each is approximately 50% larger than the previous.
