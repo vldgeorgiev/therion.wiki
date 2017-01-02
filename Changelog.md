@@ -1,6 +1,8 @@
 ### XTherion
 * December 2016
+  * Custom XTherion display of some point symbols (stalagmite, column, straw, etc) by Marco Corvi
   * Russian translation updates by V. Suhachev
+  * Fix issues with copy/paste and context menus by V. Suhachev
 * November 2016
   * Added 4 more symbol scales to the existing 5 ones: 2XS < XS < S < M < L < XL < 2XL < 3XL < 4XL. Each is approximately 50% larger than the previous.
 
